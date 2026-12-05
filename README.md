@@ -125,14 +125,14 @@ Thank you to the following projects for data and contributions:
 | `custom.txt` | 26260 |
 | `direct.txt` | 110165 |
 | `edu.txt` | 37 |
-| `gfw.txt` | 4484 |
+| `gfw.txt` | 4487 |
 | `google.txt` | 112 |
 | `greatfire.txt` | 12 |
 | `icloud.txt` | 53 |
 | `openai.txt` | 25 |
 | `private.txt` | 132 |
-| `proxy.txt` | 27294 |
-| `reject.txt` | 208460 |
+| `proxy.txt` | 27299 |
+| `reject.txt` | 208802 |
 | `tld-not-cn.txt` | 817 |
 
 ### RULE-SET
@@ -145,13 +145,13 @@ Thank you to the following projects for data and contributions:
 | `custom.txt` | 26260 |
 | `direct.txt` | 110165 |
 | `edu.txt` | 37 |
-| `gfw.txt` | 4484 |
+| `gfw.txt` | 4487 |
 | `google.txt` | 112 |
 | `greatfire.txt` | 12 |
 | `icloud.txt` | 53 |
 | `openai.txt` | 26 |
 | `private.txt` | 132 |
-| `proxy.txt` | 27294 |
-| `reject.txt` | 208460 |
+| `proxy.txt` | 27299 |
+| `reject.txt` | 208802 |
 | `tld-not-cn.txt` | 817 |
 <!-- STATS:END -->
