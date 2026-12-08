@@ -132,7 +132,7 @@ Thank you to the following projects for data and contributions:
 | `openai.txt` | 25 |
 | `private.txt` | 132 |
 | `proxy.txt` | 27305 |
-| `reject.txt` | 209513 |
+| `reject.txt` | 210950 |
 | `tld-not-cn.txt` | 817 |
 
 ### RULE-SET
@@ -152,6 +152,6 @@ Thank you to the following projects for data and contributions:
 | `openai.txt` | 26 |
 | `private.txt` | 132 |
 | `proxy.txt` | 27305 |
-| `reject.txt` | 209513 |
+| `reject.txt` | 210950 |
 | `tld-not-cn.txt` | 817 |
 <!-- STATS:END -->
