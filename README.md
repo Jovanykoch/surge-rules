@@ -123,7 +123,7 @@ Thank you to the following projects for data and contributions:
 | `apple.txt` | 165 |
 | `cn.txt` | 224 |
 | `custom.txt` | 26260 |
-| `direct.txt` | 108802 |
+| `direct.txt` | 108732 |
 | `edu.txt` | 37 |
 | `gfw.txt` | 4487 |
 | `google.txt` | 112 |
@@ -132,7 +132,7 @@ Thank you to the following projects for data and contributions:
 | `openai.txt` | 25 |
 | `private.txt` | 132 |
 | `proxy.txt` | 27304 |
-| `reject.txt` | 211725 |
+| `reject.txt` | 212101 |
 | `tld-not-cn.txt` | 817 |
 
 ### RULE-SET
@@ -143,7 +143,7 @@ Thank you to the following projects for data and contributions:
 | `apple.txt` | 165 |
 | `cn.txt` | 224 |
 | `custom.txt` | 26260 |
-| `direct.txt` | 108802 |
+| `direct.txt` | 108732 |
 | `edu.txt` | 37 |
 | `gfw.txt` | 4487 |
 | `google.txt` | 112 |
@@ -152,6 +152,6 @@ Thank you to the following projects for data and contributions:
 | `openai.txt` | 26 |
 | `private.txt` | 132 |
 | `proxy.txt` | 27304 |
-| `reject.txt` | 211725 |
+| `reject.txt` | 212101 |
 | `tld-not-cn.txt` | 817 |
 <!-- STATS:END -->
