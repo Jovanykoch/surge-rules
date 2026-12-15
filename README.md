@@ -131,8 +131,8 @@ Thank you to the following projects for data and contributions:
 | `icloud.txt` | 53 |
 | `openai.txt` | 25 |
 | `private.txt` | 132 |
-| `proxy.txt` | 27312 |
-| `reject.txt` | 213157 |
+| `proxy.txt` | 27315 |
+| `reject.txt` | 214969 |
 | `tld-not-cn.txt` | 817 |
 
 ### RULE-SET
@@ -151,7 +151,7 @@ Thank you to the following projects for data and contributions:
 | `icloud.txt` | 53 |
 | `openai.txt` | 26 |
 | `private.txt` | 132 |
-| `proxy.txt` | 27312 |
-| `reject.txt` | 213157 |
+| `proxy.txt` | 27315 |
+| `reject.txt` | 214969 |
 | `tld-not-cn.txt` | 817 |
 <!-- STATS:END -->
