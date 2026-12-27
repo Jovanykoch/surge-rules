@@ -125,15 +125,15 @@ Thank you to the following projects for data and contributions:
 | `custom.txt` | 26260 |
 | `direct.txt` | 108094 |
 | `edu.txt` | 37 |
-| `gfw.txt` | 4497 |
-| `google.txt` | 112 |
+| `gfw.txt` | 4537 |
+| `google.txt` | 0 |
 | `greatfire.txt` | 12 |
 | `icloud.txt` | 53 |
 | `openai.txt` | 25 |
-| `private.txt` | 132 |
-| `proxy.txt` | 26908 |
-| `reject.txt` | 217884 |
-| `tld-not-cn.txt` | 817 |
+| `private.txt` | 0 |
+| `proxy.txt` | 26944 |
+| `reject.txt` | 218275 |
+| `tld-not-cn.txt` | 0 |
 
 ### RULE-SET
 
@@ -145,13 +145,13 @@ Thank you to the following projects for data and contributions:
 | `custom.txt` | 26260 |
 | `direct.txt` | 108094 |
 | `edu.txt` | 37 |
-| `gfw.txt` | 4497 |
-| `google.txt` | 112 |
+| `gfw.txt` | 4537 |
+| `google.txt` | 0 |
 | `greatfire.txt` | 12 |
 | `icloud.txt` | 53 |
 | `openai.txt` | 26 |
-| `private.txt` | 132 |
-| `proxy.txt` | 26908 |
-| `reject.txt` | 217884 |
-| `tld-not-cn.txt` | 817 |
+| `private.txt` | 0 |
+| `proxy.txt` | 26944 |
+| `reject.txt` | 218275 |
+| `tld-not-cn.txt` | 0 |
 <!-- STATS:END -->
