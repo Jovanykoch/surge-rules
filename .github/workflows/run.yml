@@ -143,6 +143,20 @@ jobs:
           awk '/^[0-9]+(\.[0-9]+){3}\/[0-9]+$/ {print "IP-CIDR,"$0} /^[0-9A-Fa-f:]+\/[0-9]+$/ {print "IP-CIDR6,"$0}' /tmp/telegramcidr.src > telegramcidr.txt
           cp telegramcidr.txt ruleset/telegramcidr.txt
 
+          # Upstream lists can carry literal duplicates (e.g. Loyalsoldier
+          # direct-list, 2026-12-29); dedupe upstream-derived files in place,
+          # keeping first occurrence order. Hand-written lists stay strict.
+          for f in icloud.txt google.txt apple.txt direct.txt proxy.txt \
+                   reject.txt private.txt gfw.txt greatfire.txt \
+                   tld-not-cn.txt cncidr.txt telegramcidr.txt \
+                   ruleset/icloud.txt ruleset/google.txt ruleset/apple.txt \
+                   ruleset/direct.txt ruleset/proxy.txt ruleset/reject.txt \
+                   ruleset/private.txt ruleset/gfw.txt ruleset/greatfire.txt \
+                   ruleset/tld-not-cn.txt ruleset/cncidr.txt \
+                   ruleset/telegramcidr.txt; do
+            awk '!seen[$0]++' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+          done
+
       - name: Check duplicate and conflict rules
         shell: bash
         run: |
